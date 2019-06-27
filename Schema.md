@@ -17,3 +17,20 @@
 
 * `add_index :users, :email, unique: true`
 * `add_index :users, :session_token, unique:true`
+
+## Projects
+| Column Name | Data Type | Details          |
+|-------------|-----------|------------------|
+| title       | string    | unique, not null |
+| description | string    | not null         |
+| author_id   | int       | foreign key      |
+| amt_pledged | int       | not null         |
+| pledge_goal | int       | not null         |
+| backers     | int       | not null         |
+| end_date    | date      | not null         |
+| category    | string    | not null         |
+| location    | string    | not null         |
+| campaign    | text      | not null         |
+
+* `add_index :projects, :title, unique: true`
+* `add_index :projects, :author_id`
