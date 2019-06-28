@@ -56,4 +56,4 @@
 | user_id     | integer   | foreign key |
 | reward_id   | integer   | foreign key |
 
-*Joins table for user and reward. Can get project association through reward
+* Joins table for user and reward. Can get project association through reward
