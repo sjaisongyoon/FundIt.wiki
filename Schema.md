@@ -34,3 +34,13 @@
 
 * `add_index :projects, :title, unique: true`
 * `add_index :projects, :author_id`
+
+## Rewards
+| Column Name   | Data Type | Details     |
+|---------------|-----------|-------------|
+| id            | integer   | primary key |
+| project_id    | integer   | foreign key |
+| title         | string    | not null    |
+| description   | text      | not null    |
+| delivery_date | date      | not null    |
+| ship_loc      | string    | not null    |
