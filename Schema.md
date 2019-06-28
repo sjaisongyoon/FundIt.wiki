@@ -47,3 +47,13 @@
 | pledge_amt | int | not null
 
 * `has_many :backers`
+
+## Backings
+
+| Column Name | Data Type | Details     |
+|-------------|-----------|-------------|
+| id          | integer   | primary key |
+| user_id     | integer   | foreign key |
+| reward_id   | integer   | foreign key |
+
+*Joins table for user and reward. Can get project association through reward
