@@ -65,3 +65,10 @@
 * `add_index :backings, [reward_id, backer_id]`
 * `belongs_to :user`
 * `belongs_to :reward`
+
+## Category
+
+| Column Name | Data Type | Details     |
+|-------------|-----------|-------------|
+| id          | integer   | primary key |
+| category_name   | string   | not null |
