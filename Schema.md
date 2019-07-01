@@ -4,12 +4,12 @@
 | Column Name     | Data Type | Details          |
 |-----------------|-----------|------------------|
 | id              | int       | primary key      |
-| name            | string    | not null         |
-| email           | string    | unique, not null |
-| password_digest | string    | not null         |
-| session_token   | string    | unique, not null |
+| name            | str    | not null         |
+| email           | str    | unique, not null |
+| password_digest | str    | not null         |
+| session_token   | str    | unique, not null |
 | biography       | text      |                  |  
-| location        | string    |                  | 
+| location        | str    |                  | 
 | time_zone       | datetime? |                  |   
 | privacy         | boolean   | default true     |  
 
@@ -22,32 +22,33 @@
 ## Projects
 | Column Name | Data Type | Details          |
 |-------------|-----------|------------------|
-| title       | string    | unique, not null |
-| description | string    | not null         |
+| title       | str    | unique, not null |
+| description | str    | not null         |
 | author_id   | int       | foreign key      |
 | amt_pledged | int       | not null         |
 | pledge_goal | int       | not null         |
 | end_date    | date      | not null         |
-| category    | string    | not null         |
-| location    | string    | not null         |
+| category_id    | int    | foreign key         |
+| location    | str    | not null         |
 | campaign    | text      | not null         |
 
 * `add_index :projects, :title, unique: true`
 * `add_index :projects, :author_id`
 * `has_many :rewards`
 * `belongs_to :user`
+* `belongs_to: category`
 * `has_many :backers, through :rewards`
 
 
 ## Rewards
 | Column Name   | Data Type | Details     |
 |---------------|-----------|-------------|
-| id            | integer   | primary key |
-| project_id    | integer   | foreign key |
-| title         | string    | not null    |
+| id            | int   | primary key |
+| project_id    | int   | foreign key |
+| title         | str    | not null    |
 | description   | text      | not null    |
 | delivery_date | date      | not null    |
-| ship_loc      | string    | not null    |
+| ship_loc      | str    | not null    |
 | pledge_amt | int | not null
 
 * `has_many :backers`
@@ -56,9 +57,9 @@
 
 | Column Name | Data Type | Details     |
 |-------------|-----------|-------------|
-| id          | integer   | primary key |
-| backer_id   | integer   | foreign key |
-| reward_id   | integer   | foreign key |
+| id          | int   | primary key |
+| backer_id   | int   | foreign key |
+| reward_id   | int   | foreign key |
 
 * Joins table for user and reward. Can get project association through reward
 * `add_index :backings, :backer_id`
@@ -70,5 +71,5 @@
 
 | Column Name | Data Type | Details     |
 |-------------|-----------|-------------|
-| id          | integer   | primary key |
-| category_name   | string   | not null |
+| id          | int   | primary key |
+| category_name   | str   | not null |
