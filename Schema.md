@@ -11,12 +11,13 @@
 | biography       | text      |                  |  
 | location        | string    |                  | 
 | time_zone       | datetime? |                  |   
-| vanity_url      | string    |                  |   
-| websites        | string    |                  |   
 | privacy         | boolean   | default true     |  
 
 * `add_index :users, :email, unique: true`
 * `add_index :users, :session_token, unique:true`
+* `has_many :backed_projects, through backings`
+* `has_many :created_projects`
+
 
 ## Projects
 | Column Name | Data Type | Details          |
@@ -26,7 +27,6 @@
 | author_id   | int       | foreign key      |
 | amt_pledged | int       | not null         |
 | pledge_goal | int       | not null         |
-| backers     | int       | not null         |
 | end_date    | date      | not null         |
 | category    | string    | not null         |
 | location    | string    | not null         |
@@ -34,6 +34,10 @@
 
 * `add_index :projects, :title, unique: true`
 * `add_index :projects, :author_id`
+* `has_many :rewards`
+* `belongs_to :user`
+* `has_many :backers, through :rewards`
+
 
 ## Rewards
 | Column Name   | Data Type | Details     |
@@ -53,7 +57,11 @@
 | Column Name | Data Type | Details     |
 |-------------|-----------|-------------|
 | id          | integer   | primary key |
-| user_id     | integer   | foreign key |
+| backer_id   | integer   | foreign key |
 | reward_id   | integer   | foreign key |
 
 * Joins table for user and reward. Can get project association through reward
+* `add_index :backings, :user_id`
+* `add_index :backings, [reward_id, user_id]`
+* `belongs_to :user`
+* `belongs_to :reward`
