@@ -16,5 +16,6 @@
 * `POST /api/projects/:projectId/rewards` : Create New Reward Associated With The Project
 * `DELETE /api/projects/:projectId/rewards/:rewardId` : Delete A Reward
 ### Backings
-* `GET /api/backings/
+* `GET /api/rewards/:rewardId/backings` : Can See All The Backings Associated With The Reward
+
 
