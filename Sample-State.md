@@ -1,5 +1,6 @@
 # Sample State Showing Normalization
-```{
+```
+{
     entities: {
 
         users: {
