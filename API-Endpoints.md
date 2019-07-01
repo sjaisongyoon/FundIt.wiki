@@ -17,5 +17,9 @@
 * `DELETE /api/projects/:projectId/rewards/:rewardId` : Delete A Reward
 ### Backings
 * `GET /api/rewards/:rewardId/backings` : Can See All The Backings Associated With The Reward
+### Categories
+* `GET /api/categories` : Shows All Categories
+* `POST /api/categories` : Create New Category
+* `GET /api/categories/:categoryId/projects` : Show All Projects That Share The Same Category Id
 
 
