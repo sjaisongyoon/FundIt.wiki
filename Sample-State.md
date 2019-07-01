@@ -1,5 +1,5 @@
 # Sample State Showing Normalization
-```
+```javascript
 {
     entities: {
 
