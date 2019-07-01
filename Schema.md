@@ -61,7 +61,7 @@
 | reward_id   | integer   | foreign key |
 
 * Joins table for user and reward. Can get project association through reward
-* `add_index :backings, :user_id`
-* `add_index :backings, [reward_id, user_id]`
+* `add_index :backings, :backer_id`
+* `add_index :backings, [reward_id, backer_id]`
 * `belongs_to :user`
 * `belongs_to :reward`
