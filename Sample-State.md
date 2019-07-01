@@ -39,7 +39,7 @@
                 amt_pledged: 6000,
                 pledge_goal: 10000,
                 end_date: "Mon July 1 2019 03:24:00 GMT...",
-                category: "tech",
+                category_id: 1,
                 location: "San Francisco, CA",
                 campaign: "Lorem ipsum dolor sit amet, consectetur adipiscing elit."+
                  "Maecenas ultrices vitae massa sit amet aliquam. Lorem ipsum dolor sit amet,"+ 
@@ -104,6 +104,17 @@
             }
 
         },
+        
+        categories: {
+
+            1: {
+                category_name: "Tech"
+            }
+            
+            2: {
+                category_name: "Art"
+            }
+       }
     }
 }
 
