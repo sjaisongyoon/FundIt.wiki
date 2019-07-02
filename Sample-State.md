@@ -2,44 +2,28 @@
 ```javascript
 {
     entities: {
-
         users: {
-
             1: {
                 id: 1,
                 name: "test tester",
                 email: "test@testuser.com",
                 biography: "An experienced product designer who has been in consumer electronics for 10 years.",
                 location: "San Francisco, CA",
-                time_zone: "PST",
+                timeZone: "PST",
                 privacy: true,
-
-                created_project_ids: [
-                    1,
-                    2
-                ],
-                
-                backed_project_ids: [
-                    1,
-                    2,
-                    3
-                ],
-
+                //created and backed_project ids obtained through selectors
             }
-
         },
-
         projects: {
-
             1: {
                 id: 1,
                 title: "Back This Project",
                 description: "One of the greatest projects ever. You won't regret backing this.",
-                author_id: 1,
-                amt_pledged: 6000,
-                pledge_goal: 10000,
+                authorId: 1,
+                amtPledged: 6000,
+                pledgeGoal: 10000,
                 end_date: "Mon July 1 2019 03:24:00 GMT...",
-                category_id: 1,
+                categoryId: 1,
                 location: "San Francisco, CA",
                 campaign: "Lorem ipsum dolor sit amet, consectetur adipiscing elit."+
                  "Maecenas ultrices vitae massa sit amet aliquam. Lorem ipsum dolor sit amet,"+ 
@@ -51,74 +35,52 @@
                  "Donec varius augue ac velit dictum pellentesque. Aenean ac lorem hendrerit, bibendum enim sit amet, pretium ipsum."+ 
                  "Phasellus quam justo, fermentum vitae faucibus nec, elementum quis turpis.",
 
-                reward_ids: [
-                     1,
-                     2,
-                     3
-                 ],
-
-                backer_ids: [
-                    1,
-                    2,
-                    3
-                ]
-
-
+                //rewards and backers from selectors
             }
         },
-
         rewards: {
-
             1: {
                 id: 1,
-                project_id: 1,
+                projectId: 1,
                 title: "Deluxe, Early Backer Package",
                 description: "Pledge $250 and receive exclusive limited edition models",
-                delivery_date: "Mon August 1 2019",
-                ship_loc: "Anywhere In The World",
-                pledge_amount: 250,
-                backer_ids: [
-                    1,
-                    2,
-                    3
-                ]
+                deliveryDate: "Mon August 1 2019",
+                shipLoc: "Anywhere In The World",
+                pledgeAmount: 250,
+                //backers obtained through selectors
             }
-
         },
-
         backings: {
-
             1: {
-                backer_id: 1
-                rewards_id: 1
+                backerId: 1
+                rewardsId: 1
             }
-            
             2: {
-                backer_id: 2
-                rewards_id: 1
+                backerId: 2
+                rewardsId: 1
             }
-
             3: {
-                backer_id: 1
-                rewards_id: 2
+                backerId: 1
+                rewardsId: 2
             }
-
         },
         
         categories: {
-
             1: {
-                category_name: "Tech"
+                categoryName: "Tech"
             }
-            
             2: {
-                category_name: "Art"
+                categoryName: "Art"
             }
        }
     }
-
     errors: {
-    
+        session: ["Invalid Credentials"]
+    }
+    sessions: {
+    }
+    ui: {
+        loading: true
     }
 }
 
