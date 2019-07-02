@@ -12,7 +12,6 @@
 * `GET /api/projects/:project_id` : Project Show Page
 * `DELETE /api/projects` : Delete A Project
 * `PATCH /api/projects/:project_id` : Update A Project
-* `GET /api/projects/:project_id/edit` : Project Edit Page
 ### `rewards`
 * `GET /api/projects/:project_id/rewards` : All Rewards Associated With The Project
 ### `backings`
