@@ -1,3 +1,5 @@
+## HTML
+* `GET /` `StaticPagesController#root`
 ## API Endpoints
 ### Session
 * `POST /api/session` : Login User
