@@ -10,7 +10,6 @@
 | `session_token`   | str    | unique, not null |
 | `biography`       | text      |                  |  
 | `location`        | str    |                  | 
-| `time_zone`       | datetime? |                  |   
 | `privacy`         | boolean   | default true     |  
 
 * `add_index :users, :email, unique: true`
