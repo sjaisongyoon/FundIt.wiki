@@ -29,7 +29,7 @@
 | `end_date`    | date      | not null         |
 | `category_id`    | int    | foreign key         |
 | `location`    | str    | not null         |
-| `campaign`    | text      | not null         |
+| `campaign`    | text      | optional         |
 
 * `add_index :projects, :title, unique: true`
 * `add_index :projects, :author_id`
