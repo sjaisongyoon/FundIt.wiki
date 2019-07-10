@@ -48,7 +48,7 @@
 | `description`   | text      | not null    |
 | `delivery_date` | date      | not null    |
 | `ship_loc`      | str    | not null    |
-| `pledge_amt` | int | not null
+| `cost` | int | not null
 
 * `has_many :backers`
 
